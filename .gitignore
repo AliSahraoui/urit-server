@@ -1,16 +1,28 @@
-# Compiled class file
+# Build artifacts
+/build/
+/bin/
+/out/
+/gradle/
+/.gradle/
+/build.tmp/
+/build-cache/
+
+# IDE
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+
+# Logs / JVM crash
+*.log
+hs_err_pid*
+replay_pid*
+
+# Compiled
 *.class
 
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
+# Archives
 *.jar
 *.war
 *.nar
@@ -18,7 +30,3 @@
 *.zip
 *.tar.gz
 *.rar
-
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
